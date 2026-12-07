@@ -1,5 +1,6 @@
 {
-  "version": 9,
+  "version": 13,
+  "apps_pinned": true,
   "name": "ha-bridge",
   "nixpkgs": "nixos-unstable",
   "icon": "home-assistant",
