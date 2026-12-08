@@ -64,6 +64,12 @@ names it.
 <!-- manifest:start -->
 <!-- Made from homelab-stack.json. Change the manifest, not these lines. -->
 
+MQTT bridge exposing host metrics, backups and stack controls to Home Assistant.
+
+## Services
+
+- [Home Assistant Bridge](https://github.com/homelab-ngx/stack-ha-bridge) (`homelab-ha.service`): Publishes host sensors, backups and stack service controls to Home Assistant over MQTT.
+
 ## Grants
 
 You approve each of these before the stack starts.
@@ -86,7 +92,7 @@ An update is kept when all of this holds, and rolled back when it does not.
 
 - `homelab-ha.service` is active.
 
-Manifest version 1.0, built with nixpkgs `nixos-unstable`. Runs on [homelab-ngx](https://github.com/homelab-ngx/homelab-ngx).
+Manifest version 1.1, built with nixpkgs `nixos-unstable`. Runs on [homelab-ngx](https://github.com/homelab-ngx/homelab-ngx).
 
 <!-- manifest:end -->
 
