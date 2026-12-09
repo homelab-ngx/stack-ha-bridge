@@ -5,14 +5,14 @@
   "description": "MQTT bridge exposing host metrics, backups and stack controls to Home Assistant.",
   "nixpkgs": "nixos-unstable",
   "icon": "home-assistant",
-  "apps_pinned": true,
   "services": [
     {
       "unit": "homelab-ha.service",
       "label": "Home Assistant Bridge",
       "description": "Publishes host sensors, backups and stack service controls to Home Assistant over MQTT.",
       "upstream": "https://github.com/homelab-ngx/stack-ha-bridge",
-      "icon": "home-assistant"
+      "icon": "home-assistant",
+      "package": "homelab-ha"
     }
   ],
   "grants": {

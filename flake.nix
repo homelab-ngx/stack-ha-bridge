@@ -18,7 +18,10 @@
         { pkgs, ... }:
         {
           imports = [ ./stack.nix ];
-          _module.args.bridge = pkgs.callPackage ./package.nix { inherit rev; };
+          nixpkgs.overlays = [
+            (final: _: { homelab-ha = final.callPackage ./package.nix { inherit rev; }; })
+          ];
+          _module.args.bridge = pkgs.homelab-ha;
         };
 
       packages.x86_64-linux = rec {
